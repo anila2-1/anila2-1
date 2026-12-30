@@ -43,4 +43,6 @@ I'm a **Full-Stack Web Developer** and **Educator** with a solid academic backgr
 ### 📫 Let's Connect
 - **LinkedIn:** https://www.linkedin.com/in/anila-amanat-58a529356
 - **Instagram:** https://www.instagram.com/anilawebdev__012
+- **Microsoft:** https://learn.microsoft.com/en-us/users/AnilaAmanat-1048
+- **Credly:** https://www.credly.com/users/anila-amanat
 - **GitHub:** anila2-1
